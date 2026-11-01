@@ -15,7 +15,7 @@
 
 服务端插件开发者，主写 Java（Paper / Spigot / Folia），也写 Kotlin、Forge 模组和一点 Node.js。
 
-现负责 [清屿服务器](https://github.com/MCQingYu-Team) 的运营与技术开发。服务器主打生电（红石科技 / 技术向生存），Java 版与基岩版共用同一套世界。
+现负责 [清屿服务器](https://github.com/MCQingYu-Team) 的运营与技术开发。服务器主打生电（红石科技 / 技术向生存）。
 
 <p align="center">
   <img width="640" src="https://cdn.jsdelivr.net/gh/MCQingYu-Team/.github@main/assets/banner.svg" alt="清屿服务器 QingYu Minecraft Server">
@@ -34,7 +34,7 @@
 | --- | --- |
 | [AntiLitematica](https://www.spigotmc.org/resources/antilitematica-%E2%80%94-packet-level-litematica-printer-detection-blocker.132953/) | 数据包级投影打印机检测与拦截，已在 SpigotMC 上架 |
 | [QshopWebUI](https://github.com/ALingqing/QshopWebUI) | QuickShop-Hikari 商店的网页管理系统，Paper 单插件方案 |
-| [AQ-Iusse](https://github.com/MCQingYu-Team/AQ-Iusse) | 用游戏内指令向 GitHub 仓库提交 Issue 的工单插件 |
+| [AQ-Iusse](https://github.com/MCQingYu-Team/AQ-Issue) | 用游戏内指令向 GitHub 仓库提交 Issue 的工单插件 |
 | [TpOffline](https://github.com/ALingqing/TpOffline) | `/tpo` 传送到离线玩家的最后下线位置 |
 | [s3ai-vscode](https://github.com/ALingqing/s3ai-vscode) | 把 S3AI 模型接入 VS Code 聊天，支持流式输出与工具调用 |
 
