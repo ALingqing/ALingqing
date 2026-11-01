@@ -1,32 +1,22 @@
-<h1 align="center">ALingqing</h1>
+<h1 align="center">ALingqing_</h1>
 
 <p align="center">
-  Minecraft 服务端 / 插件开发者
+  Minecraft 插件开发者
   <br>
-  <sub>JAVA&nbsp;·&nbsp;PAPER / SPIGOT / FOLIA&nbsp;·&nbsp;KOTLIN&nbsp;·&nbsp;FORGE&nbsp;·&nbsp;NODE.JS</sub>
+  <sub>JAVA&nbsp;·&nbsp;PAPER / SPIGOT / FOLIA&nbsp;·&nbsp;KOTLIN&nbsp;·&nbsp;FORGE&nbsp</sub>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Ckotlin%2Cjavascript%2Ctypescript%2Cnodejs%2Cmysql%2Cgit%2Clinux&perline=8&theme=dark">
-    <img src="https://skillicons.dev/icons?i=java%2Ckotlin%2Cjavascript%2Ctypescript%2Cnodejs%2Cmysql%2Cgit%2Clinux&perline=8&theme=light" alt="技术栈">
-  </picture>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-服务端插件开发者，主写 Java（Paper / Spigot / Folia），也写 Kotlin、Forge 模组和一点 Node.js。
-
-现负责 [清屿服务器](https://github.com/MCQingYu-Team) 的运营与技术开发。服务器主打生电（红石科技 / 技术向生存）。
-
-<p align="center">
-  <img width="640" src="https://cdn.jsdelivr.net/gh/MCQingYu-Team/.github@main/assets/banner.svg" alt="清屿服务器 QingYu Minecraft Server">
-</p>
-
-<p align="center">
-  <a href="https://github.com/MCQingYu-Team"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FMCQingYu-Team%2F.github%2Fstatus%2Fserver-status.json&style=flat-square&cacheSeconds=120" alt="清屿服务器状态"></a>
-  <a href="https://www.aqcraft.cn/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-aqcraft.cn-9bf1ff?style=flat-square&labelColor=rgba%2836%2C41%2C67%2C0.5%29" alt="清屿官网"></a>
-  <a href="https://qm.qq.com/q/UtMBMfsr8m"><img src="https://img.shields.io/badge/QQ%E7%BE%A4-%E5%8A%A0%E5%85%A5%E7%BE%A4%E8%81%8A-9bf1ff?style=flat-square&labelColor=rgba%2836%2C41%2C67%2C0.5%29" alt="QQ 群"></a>
-  <a href="https://github.com/MCQingYu-Team/QingYu-docs"><img src="https://img.shields.io/badge/%E8%A7%84%E5%88%99%E6%96%87%E6%A1%A3-QingYu--docs-9bf1ff?style=flat-square&labelColor=rgba%2836%2C41%2C67%2C0.5%29" alt="规则文档"></a>
-</p>
+Minecraft 插件开发者，主写 Java（Paper / Spigot / Folia）
 
 ## 项目
 
@@ -34,7 +24,7 @@
 | --- | --- |
 | [AntiLitematica](https://www.spigotmc.org/resources/antilitematica-%E2%80%94-packet-level-litematica-printer-detection-blocker.132953/) | 数据包级投影打印机检测与拦截，已在 SpigotMC 上架 |
 | [QshopWebUI](https://github.com/ALingqing/QshopWebUI) | QuickShop-Hikari 商店的网页管理系统，Paper 单插件方案 |
-| [AQ-Iusse](https://github.com/MCQingYu-Team/AQ-Issue) | 用游戏内指令向 GitHub 仓库提交 Issue 的工单插件 |
+| [AQ-Issue](https://github.com/MCQingYu-Team/AQ-Issue) | 用游戏内指令向 GitHub 仓库提交 Issue 的工单插件 |
 | [TpOffline](https://github.com/ALingqing/TpOffline) | `/tpo` 传送到离线玩家的最后下线位置 |
 | [s3ai-vscode](https://github.com/ALingqing/s3ai-vscode) | 把 S3AI 模型接入 VS Code 聊天，支持流式输出与工具调用 |
 
@@ -69,4 +59,16 @@
 
 ## 联系
 
-[邮箱](mailto:dylingqing@qq.com) &nbsp;·&nbsp; [SpigotMC](https://www.spigotmc.org/resources/antilitematica-%E2%80%94-packet-level-litematica-printer-detection-blocker.132953/) &nbsp;·&nbsp; [清屿官网](https://www.aqcraft.cn/) &nbsp;·&nbsp; [清屿 GitHub](https://github.com/MCQingYu-Team)
+<p align="center">
+  <a href="mailto:dylingqing@qq.com"><img src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-dylingqing%40qq.com-EA4335?style=flat-square" alt="邮箱"></a>
+  <a href="https://discord.com/users/1367751805664231534"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://x.com/aqing_1"><img src="https://img.shields.io/badge/X-%40aqing__1-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://space.bilibili.com/3546906823231791"><img src="https://img.shields.io/badge/Bilibili-00A4DB?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ALingqing"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.spigotmc.org/members/alingqing_.2404122/"><img src="https://img.shields.io/badge/SpigotMC-ED8106?style=flat-square&logo=spigotmc&logoColor=white" alt="SpigotMC"></a>
+  <a href="https://modrinth.com/user/ALingqing"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a>
+  <a href="https://www.aqcraft.cn/"><img src="https://img.shields.io/badge/%E7%BD%91%E7%AB%99-aqcraft.cn-2F81F7?style=flat-square&logo=googlechrome&logoColor=white" alt="网站"></a>
+</p>
